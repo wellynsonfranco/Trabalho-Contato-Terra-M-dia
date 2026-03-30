@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Documento</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div id="titulo_principal">
+            <h1 > O senhor dos aneis</h1>
+            <h2 > Uma das triologia mais famosas dos cinemas 
+                pneumoultramicroscopicossili<wbr>covulcanoconiótico
+            </h2>
+       
+            <nav>
+                <a href="index.html">home</a>
+                <a href="Sinopse.html">Sinopse</a>
+                <a href="Imagemfilme.html">Imagem do filme</a>
+                <a href="personagem.html">Personagens principais</a>
+                <a href="informacoes.html">Informações</a>
+                <a href="ordemfilmes.html">Ordem dos filmes</a>
+                <a href="Curiosidades.html">Curisidades</a>
+                <a href="Impactocultural.html">Impacto cultural</a>
+                <a href="#conclusao">Conclusão</a>
+                <a href="contato.html">Contato</a>
+                
+            </nav>
+    </div>
+
+        <h1 class="titulo_segundario">Contato com a Terra Média</h1>
+
+        <p>Envie sua mensagem diretamente para o Concelho de Elrond.</p>
+
+            <form action="processa.php" method="POST" autocomplete="off">
+
+                    <legend>Cadastro</legend>
+                <label for="nomepessoa">Seu Nome na Terra Média:</label>
+                <input type="text" name="Nomepessoa" 
+                id nome="nomepessoa" minlength="3" maxlength="15"
+                required placeholder="Ex:Aragorn"><br><br>
+                
+                <label for="email">Seu Corvo Eletrönico(E-mail):</label>
+                <input type="email" name="email" id="email"
+                required placeholder="E-mail"><br><br>
+
+                <label for="Ano">Ano de nascimento: </label>
+                <input type="number" id="ano" name="ano" max="2014" min="1900"
+                required placeholder="xx/xx/xxxx"><br><br>
+
+                <fieldset>
+                    <legend>Qual é a sua raça?</legend>
+                    <label for="filme1"><input type="radio" name="filme" id="filme1" value="filme 1">Humano</label>
+                    <label for="filme1"><input type="radio" name="filme" id="filme1" value="filme 1">Elfo</label>
+                    <label for="filme1"><input type="radio" name="filme" id="filme1" value="filme 1">Anão</label>
+                    <label for="filme1"><input type="radio" name="filme" id="filme1" value="filme 1">Hobbit</label>
+                </fieldset>
+
+            <div>
+                <label for="nomepessoa">Escolha seu filme favorito:</label>
+                <select id="lista_suspensa" name="lista">
+                        <option value="teste 1">O Retorno do rei</option>
+                        <option valeue="teste 2">A Sociedade do Anel</option>
+                        <option velue="teste 3">As Duas Torres</option>
+                        <option velue="teste 4">O Retorno do Rei</option>
+                       
+                </select><br><br>
+            </div>
+            <div>
+                <label for="nomepessoa">Escolha um local da Terra Média:</label>
+                 <select id="lista_suspensa" name="lista">
+                    <optgroup label="Reinos dos Homens ">
+                        <option value="teste 1">Gondor</option>
+                        <option valeue="teste 2">Rohan</option>
+                    </optgroup>
+
+                        <optgroup label="Terras Élficas ">
+                        <option velue="teste 3">Valfenda</option>
+                        <option velue="teste 4">Lothlórien</option>
+                    </optgroup>
+
+                        <optgroup label="Outros ">
+                       <option velue="teste 3">Mordor</option>
+                        <option velue="teste 4">Condado</option>
+                    </optgroup>
+                </select><br><br>
+            </div>
+
+            <fieldset>
+                    <legend>Suas habilidades</legend>
+                    <label><input type="checkbox" name="php" valeue="php">Espada</label>
+                    <label><input type="checkbox" name="html5" value="html5">Arco e flecha</label>
+                    <label><input type="checkbox" name="css" value="css">Magia</label>
+                    <label><input type="checkbox" name="js" value="js">Furtividade Hobbit</label>
+                </fieldset><br><br>
+            <div>
+                <label>Nível de coragem (1 a 10):</label>
+                <input type="range" max="10" min="1" id="nivel" name="nivel"><br><br>
+          </div>
+
+            <div>
+                <!--Datalist de possíveis origem de reinos--> 
+                <label for="busca_datalist">Seu Reino de Origem:</label>
+                    <input type="text" id="busca_datalist" list="reinos">
+                    <datalist id="reinos">
+                        <option>Gondor</option>
+                        <option>Rohan</option>
+                        <option>Mordor</option>
+                        <option>Condado</option>
+                    </datalisit>
+            </div>
+                <label for="cor">Cor do seu manto:</label>
+                <input type="color" id="cor" name="cor"><br><br>
+
+                    <label for="data">Data da sua jornada:</label>
+                    <input type="date" name="data" id="data"><br><br>
+
+                    <label for="mes">Anexe uma relíquia:</label>
+                    <input type="file" name="foto" id="ifoto">
+
+            <div>
+                <label for="descricao">Mensagem ao Conselho:</label><br>
+                <textarea cols="30"  rows="10" name="descricao" id="descricao">
+                </textarea><br><br>
+            </div>
+
+                <button type="reset">Apagar Pergaminho</button>
+                <button type="submit">Enviar para Valfenda</button>
+            
+            </form>
+            
+</body>
+</html>
